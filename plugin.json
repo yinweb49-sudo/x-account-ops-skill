@@ -1,0 +1,12 @@
+{
+  "name": "x-account-ops",
+  "displayName": "X 账号增长运营副驾驶",
+  "version": "1.0.0",
+  "description": "从 0 到 1 起号与长期增长运营 X（原 Twitter）中文/出海账号的完整实操 Skill，覆盖定位基建、冷启动、短推长文、自引用飞轮、选题打分、周复盘与 8 条封号红线质检。",
+  "repository": "https://github.com/yinweb49-sudo/x-account-ops-skill",
+  "suggestedPrompts": [
+    "用 x-account-ops 技能，按定位三问一步步访谈我，帮我初始化账号档案并出一版四要素 Bio 方案",
+    "读一下我的账号档案，结合这个真实案例按短推标准排版写 2 个版本并完成 5 项发布前质检",
+    "这是我本周发帖的曝光、点赞、收藏和涨粉数据，请按每周 15 分钟复盘 4 指标帮我诊断并给下周动作"
+  ]
+}

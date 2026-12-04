@@ -1,0 +1,22 @@
+{
+  "name": "x-account-ops-marketplace",
+  "owner": {
+    "name": "yinweb49-sudo"
+  },
+  "metadata": {
+    "description": "X（原 Twitter）账号 0→1 万粉全流程增长运营 Skill 仓库（含人机分工红线与发布前 5 项质检门禁）。",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "x-account-ops",
+      "description": "从 0 到 1 起号与长期增长运营 X（原 Twitter）中文/出海账号的完整实操 Skill，涵盖定位装修、冷启动双路线、短推/长文/自引用飞轮、选题双维打分、每周 15 分钟复盘与 8 条封号红线自查。",
+      "version": "1.0.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/x-account-ops"
+      ]
+    }
+  ]
+}
